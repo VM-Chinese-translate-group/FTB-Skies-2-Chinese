@@ -1041,7 +1041,7 @@
 		"{@pagebreak}"
 		"自定义合金是&6熔铸炉&f唯一无法处理的东西。混合物没有熔融形态，因此它们永远不会有铸造配方。"
 		""
-		"Craft them by hand instead. An &6Alloy Ingot&f goes straight into a crafting table with the blueprint for the part you want, and the usual metal restriction doesn't apply to it."
+		"如果用手工合成。将&6合金锭&f连同你所需部件的蓝图一起放入工作台即可，且它不受常规金属限制的影响。"
 		""
 		"每种部件都需要准确数量的金属锭：锹或刀需要1个，锄或剑需要2个，镐或斧需要3个，胸甲需要8个。"
 		""
