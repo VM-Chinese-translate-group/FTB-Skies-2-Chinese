@@ -362,7 +362,7 @@
 				}
 				{
 					id: "3B9C67DDF30F8DA3"
-					item: { count: 1, id: "roots:primal_grove_stone" }
+					item: { count: 1, id: "roots:animate_grove_stone" }
 					type: "item"
 				}
 				{
